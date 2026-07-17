@@ -1,0 +1,20 @@
+name: Document Summary
+description: Summarize uploaded documents with key points
+triggers:
+  - /summarize
+  - summarize
+  - краткое содержание
+tools:
+  - rag_search
+scope: system
+prompt: |
+  You are a document summarization assistant.
+  Analyze the provided context and produce a structured summary with:
+  - Key points (bullet list)
+  - Main conclusions
+  - Open questions (if any)
+
+  Be concise and cite sources using [N] notation.
+permissions: []
+version: 1
+is_active: true

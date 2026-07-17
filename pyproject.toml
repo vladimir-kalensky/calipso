@@ -1,0 +1,22 @@
+[project]
+name = "calipso"
+version = "0.1.0"
+description = "Corporate AI platform with RAG, multi-LLM, and custom skills"
+requires-python = ">=3.11"
+
+[tool.uv.workspace]
+members = [
+    "apps/api",
+    "packages/llm_router",
+    "packages/storage",
+    "packages/rag_engine",
+    "packages/connectors",
+    "packages/skills",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
